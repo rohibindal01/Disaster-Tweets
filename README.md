@@ -98,7 +98,7 @@ That's it — the script handles **everything** in one go:
 
 ---
 
-## 📊 Results (Expected)
+## 📊 Results 
 
 | Metric    | Value     |
 |-----------|-----------|
@@ -146,8 +146,3 @@ That's it — the script handles **everything** in one go:
 - `matplotlib / seaborn` — Visualizations
 - `kaggle` — Dataset download API
 
----
-
-## 📄 License
-
-MIT License — free to use, modify, and distribute.
